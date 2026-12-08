@@ -1,0 +1,9 @@
+# Local Python environments
+.venv/
+.venv-wsl/
+venv/
+
+# Python bytecode and pytest cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
